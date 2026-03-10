@@ -1,0 +1,20 @@
+# Build folders
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+
+# IDE
+.idea/
+.vscode/
